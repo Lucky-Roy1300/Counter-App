@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: linear-gradient(-45deg, #ff6ec4, #7873f5, #42e695, #ff9a9e);
+    background-size: 400% 400%;
+    animation: gradientShift 8s ease infinite;
+    font-family: Arial, sans-serif;
+}
+
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.container {
+    background: rgba(0, 0, 0, 0.4);
+    color: white;
+    width: 500px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin-bottom: 10px;
+    margin-top: 10px;
+   
+    
+
+}
+
+h1 {
+    margin-bottom: 50px;
+   font-size: 3rem;
+}
+
+p {
+    margin-bottom: 20px;
+    font-size: 1rem;
+    margin-top: 5px
+}
+
+.count {
+    font-size: 6.5rem;
+    margin: 20px 0;
+}
+
+.button-row {
+    display: flex;
+    gap: 70px;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.minus, .add {
+    font-size: 2rem;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    cursor: pointer;
+    color: white;
+}
+
+
+
+.minus {
+    background: #e74c3c;
+}
+
+.add {
+    background: #27ae60;
+}
+
+button:hover {
+  background-color: #c5ab41; 
+  transform: scale(1.05); 
+  box-shadow: 0 0 15px rgba(127, 51, 111, 0.8); 
+}
+
+.reset {
+    font-size: 1.2rem;
+    padding: 12px 50px;
+    border-radius: 10px;
+    border: none;
+    background: #34495e;
+    color: white;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 50px;
+
+}
